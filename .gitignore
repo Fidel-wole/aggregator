@@ -1,5 +1,4 @@
 # Binaries for programs and plugins
-.env
 *.exe
 *.exe~
 *.dll
@@ -16,7 +15,6 @@
 # vendor/
 .idea/
 vendor/
-.vscode/
 tmp/
 logs.txt
 bin/
@@ -29,3 +27,5 @@ __debug*
 
 # Misc
 .air.toml
+config.bat
+node_modules
